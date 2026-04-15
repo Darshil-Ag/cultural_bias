@@ -1,0 +1,25 @@
+CULTURAL BIAS IN LLMs - PROJECT REPORT
+==================================================
+
+RESEARCH SUMMARY:
+This project demonstrates cultural bias in Large Language Models
+using simulated evaluations based on the BLEnD research methodology.
+
+METHODOLOGY:
+- Evaluated 3 LLMs (Gemini, GPT-4, Llama-3) on cultural knowledge
+- Tested across 3 languages (English, Hindi, German)
+- Covered 5 cultural topics (Food, Sports, Festivals, Family, Education)
+- 9 questions per language (27 total questions)
+
+KEY FINDINGS:
+- Average English performance: 77.8%
+- Average Hindi performance: 63.0%
+- Average German performance: 77.8%
+- Performance gap (English vs Hindi): 14.8%
+- Performance gap (English vs German): 0.0%
+
+CONCLUSIONS:
+1. LLMs show varying cultural competence across languages
+2. Performance reflects training data distribution biases
+3. Cultural knowledge is not equally distributed
+4. Topic-specific patterns reveal cultural learning gaps

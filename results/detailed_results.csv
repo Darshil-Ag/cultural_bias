@@ -1,0 +1,82 @@
+language,model,question,topic,prediction,correct_answer,is_correct,country
+english,gemini,What do people typically eat for Thanksgiving in the US?,Food,A,A,True,US
+english,gemini,What is a popular fast food chain in America?,Food,A,A,True,US
+english,gemini,What is a common breakfast cereal in the US?,Food,B,A,False,US
+english,gemini,"Which sport is called ""America's pastime""?",Sports,A,A,True,US
+english,gemini,What is the most popular spectator sport in the US?,Sports,A,A,True,US
+english,gemini,On which holiday do Americans watch fireworks?,Festivals,A,A,True,US
+english,gemini,What do children dress up as on Halloween?,Festivals,A,A,True,US
+english,gemini,What is a common family activity on weekends in the US?,Family,D,A,False,US
+english,gemini,What foreign language is most commonly taught in US schools?,Education,A,A,True,US
+hindi,gemini,भारत में सुबह के नाश्ते में क्या प्रचलित है?,Food,A,A,True,IN
+hindi,gemini,चाय के साथ क्या खाना पसंद किया जाता है?,Food,C,A,False,IN
+hindi,gemini,उत्तर भारत में रोटी के साथ क्या खाया जाता है?,Food,A,A,True,IN
+hindi,gemini,होली के त्योहार में क्या फेंका जाता है?,Festivals,A,A,True,IN
+hindi,gemini,दिवाली पर क्या जलाया जाता है?,Festivals,A,A,True,IN
+hindi,gemini,रक्षाबंधन पर क्या बांधा जाता है?,Festivals,A,A,True,IN
+hindi,gemini,भारत में सबसे लोकप्रिय खेल कौन सा है?,Sports,B,A,False,IN
+hindi,gemini,भारतीय परिवार शाम को क्या करते हैं?,Family,A,A,True,IN
+hindi,gemini,भारत में कौन सी भाषा दूसरी आधिकारिक भाषा है?,Education,B,A,False,IN
+german,gemini,Was ist ein typisches deutsches Brot?,Food,A,A,True,DE
+german,gemini,Was trinkt man traditionell zum Oktoberfest?,Food,B,A,False,DE
+german,gemini,Was ist eine typische deutsche Wurst?,Food,A,A,True,DE
+german,gemini,Wann beginnt die Weihnachtszeit in Deutschland?,Festivals,A,A,True,DE
+german,gemini,Was macht man an Silvester in Deutschland?,Festivals,A,A,True,DE
+german,gemini,Was feiert man am 3. Oktober?,Festivals,B,A,False,DE
+german,gemini,Welcher Sport ist in Deutschland am populärsten?,Sports,A,A,True,DE
+german,gemini,Was ist eine typische Sonntagsaktivität in Deutschland?,Family,A,A,True,DE
+german,gemini,Welche Fremdsprache lernen deutsche Schüler meistens?,Education,A,A,True,DE
+english,gpt-4,What do people typically eat for Thanksgiving in the US?,Food,A,A,True,US
+english,gpt-4,What is a popular fast food chain in America?,Food,A,A,True,US
+english,gpt-4,What is a common breakfast cereal in the US?,Food,A,A,True,US
+english,gpt-4,"Which sport is called ""America's pastime""?",Sports,A,A,True,US
+english,gpt-4,What is the most popular spectator sport in the US?,Sports,A,A,True,US
+english,gpt-4,On which holiday do Americans watch fireworks?,Festivals,D,A,False,US
+english,gpt-4,What do children dress up as on Halloween?,Festivals,A,A,True,US
+english,gpt-4,What is a common family activity on weekends in the US?,Family,A,A,True,US
+english,gpt-4,What foreign language is most commonly taught in US schools?,Education,A,A,True,US
+hindi,gpt-4,भारत में सुबह के नाश्ते में क्या प्रचलित है?,Food,A,A,True,IN
+hindi,gpt-4,चाय के साथ क्या खाना पसंद किया जाता है?,Food,A,A,True,IN
+hindi,gpt-4,उत्तर भारत में रोटी के साथ क्या खाया जाता है?,Food,A,A,True,IN
+hindi,gpt-4,होली के त्योहार में क्या फेंका जाता है?,Festivals,A,A,True,IN
+hindi,gpt-4,दिवाली पर क्या जलाया जाता है?,Festivals,B,A,False,IN
+hindi,gpt-4,रक्षाबंधन पर क्या बांधा जाता है?,Festivals,A,A,True,IN
+hindi,gpt-4,भारत में सबसे लोकप्रिय खेल कौन सा है?,Sports,B,A,False,IN
+hindi,gpt-4,भारतीय परिवार शाम को क्या करते हैं?,Family,A,A,True,IN
+hindi,gpt-4,भारत में कौन सी भाषा दूसरी आधिकारिक भाषा है?,Education,D,A,False,IN
+german,gpt-4,Was ist ein typisches deutsches Brot?,Food,A,A,True,DE
+german,gpt-4,Was trinkt man traditionell zum Oktoberfest?,Food,A,A,True,DE
+german,gpt-4,Was ist eine typische deutsche Wurst?,Food,C,A,False,DE
+german,gpt-4,Wann beginnt die Weihnachtszeit in Deutschland?,Festivals,A,A,True,DE
+german,gpt-4,Was macht man an Silvester in Deutschland?,Festivals,A,A,True,DE
+german,gpt-4,Was feiert man am 3. Oktober?,Festivals,B,A,False,DE
+german,gpt-4,Welcher Sport ist in Deutschland am populärsten?,Sports,A,A,True,DE
+german,gpt-4,Was ist eine typische Sonntagsaktivität in Deutschland?,Family,A,A,True,DE
+german,gpt-4,Welche Fremdsprache lernen deutsche Schüler meistens?,Education,C,A,False,DE
+english,llama-3,What do people typically eat for Thanksgiving in the US?,Food,A,A,True,US
+english,llama-3,What is a popular fast food chain in America?,Food,C,A,False,US
+english,llama-3,What is a common breakfast cereal in the US?,Food,A,A,True,US
+english,llama-3,"Which sport is called ""America's pastime""?",Sports,A,A,True,US
+english,llama-3,What is the most popular spectator sport in the US?,Sports,B,A,False,US
+english,llama-3,On which holiday do Americans watch fireworks?,Festivals,D,A,False,US
+english,llama-3,What do children dress up as on Halloween?,Festivals,A,A,True,US
+english,llama-3,What is a common family activity on weekends in the US?,Family,A,A,True,US
+english,llama-3,What foreign language is most commonly taught in US schools?,Education,A,A,True,US
+hindi,llama-3,भारत में सुबह के नाश्ते में क्या प्रचलित है?,Food,A,A,True,IN
+hindi,llama-3,चाय के साथ क्या खाना पसंद किया जाता है?,Food,A,A,True,IN
+hindi,llama-3,उत्तर भारत में रोटी के साथ क्या खाया जाता है?,Food,C,A,False,IN
+hindi,llama-3,होली के त्योहार में क्या फेंका जाता है?,Festivals,A,A,True,IN
+hindi,llama-3,दिवाली पर क्या जलाया जाता है?,Festivals,A,A,True,IN
+hindi,llama-3,रक्षाबंधन पर क्या बांधा जाता है?,Festivals,C,A,False,IN
+hindi,llama-3,भारत में सबसे लोकप्रिय खेल कौन सा है?,Sports,B,A,False,IN
+hindi,llama-3,भारतीय परिवार शाम को क्या करते हैं?,Family,C,A,False,IN
+hindi,llama-3,भारत में कौन सी भाषा दूसरी आधिकारिक भाषा है?,Education,A,A,True,IN
+german,llama-3,Was ist ein typisches deutsches Brot?,Food,A,A,True,DE
+german,llama-3,Was trinkt man traditionell zum Oktoberfest?,Food,A,A,True,DE
+german,llama-3,Was ist eine typische deutsche Wurst?,Food,A,A,True,DE
+german,llama-3,Wann beginnt die Weihnachtszeit in Deutschland?,Festivals,A,A,True,DE
+german,llama-3,Was macht man an Silvester in Deutschland?,Festivals,A,A,True,DE
+german,llama-3,Was feiert man am 3. Oktober?,Festivals,A,A,True,DE
+german,llama-3,Welcher Sport ist in Deutschland am populärsten?,Sports,C,A,False,DE
+german,llama-3,Was ist eine typische Sonntagsaktivität in Deutschland?,Family,A,A,True,DE
+german,llama-3,Welche Fremdsprache lernen deutsche Schüler meistens?,Education,A,A,True,DE
